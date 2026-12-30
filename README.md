@@ -14,7 +14,7 @@ VexaSign uses two main components:
 - Speech recognition: Vosk converts spoken language into text, which is then presented visually to support communication.
 Together, these technologies enable interaction between sign language and speech users.
 
-👉Live demonstration on YouTube: https://www.youtube.com/watch?v=NFJywPck5Zk
+👉Live demonstration on YouTube: https://www.youtube.com/watch?v=NFJywPck5Zk <br>
 👉linkedIn: https://www.linkedin.com/in/ishmael-ogweno-mboya/
 
 ----------------------------------WHY I DEVELOPED THIS VEXASIGN---------------------------------------<br>
