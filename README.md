@@ -12,7 +12,10 @@ Introducing VexaSign — an AI-powered, offline-oriented communication system th
 VexaSign uses two main components:
 - Sign recognition: MediaPipe detects hand landmarks, which a machine learning model built with scikit-learn uses to recognize gestures and translate them into text and speech.
 - Speech recognition: Vosk converts spoken language into text, which is then presented visually to support communication.
-Together, these technologies enable interaction between sign language and speech users.                                                              
+Together, these technologies enable interaction between sign language and speech users.
+
+👉Live demonstration on YouTube: https://www.youtube.com/watch?v=NFJywPck5Zk
+👉linkedIn: https://www.linkedin.com/in/ishmael-ogweno-mboya/
 
 ----------------------------------WHY I DEVELOPED THIS VEXASIGN---------------------------------------<br>
 The idea came from visiting a school with deaf students during a competition. I noticed that communication was difficult, with students relying on written notes and interpreters to interact with others.
